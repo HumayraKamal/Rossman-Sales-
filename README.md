@@ -1,5 +1,9 @@
 # Rossman-Sales-
-Sales forecasting. Full report: https://docs.google.com/document/d/1-eEG3mevf1wg0b--lXHDUuTQw4iQZsIAE_hQZfvoHE4/edit?usp=sharing
+Sales forecasting. 
+
+Full report: https://docs.google.com/document/d/1-eEG3mevf1wg0b--lXHDUuTQw4iQZsIAE_hQZfvoHE4/edit?usp=sharing
+
+Slides:https://canva.link/qjx8ttm17teo6qx
 
 ### Summary: 
 
